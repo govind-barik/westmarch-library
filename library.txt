@@ -1,0 +1,3 @@
+Common|The Rusty Blade|Common|A tale of a broken sword.
+Rare|Ancient Rituals|Abyssal|Dark whispers fill the pages.
+Ancient|The First King|Celestial|The ink glows with divine light.
