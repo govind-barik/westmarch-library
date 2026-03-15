@@ -1,0 +1,11 @@
+{
+  "name": "Westmarch Library",
+  "author": "YourGitHubName",
+  "description": "A dynamic library search tool.",
+  "commands": [
+    {
+      "name": "library",
+      "script": "library.py"
+    }
+  ]
+}
