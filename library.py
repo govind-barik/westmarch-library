@@ -1,7 +1,7 @@
 <drac2>
 # 1. FETCH DATA FROM GVAR
 # We will create this Gvar in the next step
-gvar_id = "PASTE_YOUR_GVAR_ID_HERE"
+gvar_id = "d0c3b7d2-72c5-490f-9c38-87c3d7891f36"
 raw_data = get_gvar(gvar_id)
 
 # 2. LUCK AND RARITY
