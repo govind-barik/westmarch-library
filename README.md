@@ -29,24 +29,16 @@ Avrae alias pack for a single `!library` command that picks a random book based 
 ## Usage
 
 - `!library`
-  - Random book by luck (default behavior).
+  - Search with normal random selection.
 - `!library <keyword>`
-  - Filters by title keyword, then random from filtered results.
+  - Filter books by title keyword before random selection.
 - `!library --comprehend`
-  - Forces normal roll for language handling.
-- `!library --local`
-  - Uses built-in local table instead of gvar (test/debug mode).
-
-## GVAR setup
-
-- The alias looks for book data in gvar id set in `library.py`.
-- Use `gvar/library_books.gvar` as the content for that gvar.
-- If gvar is empty/missing, the alias automatically falls back to built-in local data, so `!library` still works.
+  - Treat language checks as normal (no adv/disadv) for text and commentary.
+- `!library <keyword> --comprehend`
+  - Combine both behaviors.
 
 ## Files
 
-- `library.py` — alias logic (`drac2`)
-- `library data` — canonical book table
-- `gvar/library_books.gvar` — paste-ready gvar payload
-- `gvar/README.md` — quick gvar setup steps
-- `manifest.json` — alias manifest
+- `library.py` — alias logic (`drac2` script)
+- `library data` — pipe-delimited table for the GVAR-backed book list
+- `manifest.json` — alias metadata
