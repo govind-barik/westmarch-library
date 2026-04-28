@@ -7,9 +7,9 @@ Common|Ballads of the River Road|Common|A travelogue with practical road lore.
 Common|Farmhouse Remedies|Common|Simple tonics and salves copied by village healers.
 Uncommon|Treatise on Fey Bargains|Sylvan|A cautionary catalog of old pacts and prices.
 Uncommon|Stonecunning Primer|Dwarvish|Notes on pressure seams and hidden dwarf vault marks.
-Rare|The Ember Concordance|Draconic|A fragmented account of pacts made with elder wyrms.|Infernal|Later scholars argue half the translations are political inventions.
+Rare|The Ember Concordance|Draconic|A fragmented account of pacts made with elder wyrms.|Infernal|Later scholars argue half the 'translations' are political inventions.
 Rare|Veil Cartography|Elvish|Maps of crossing points between mortal roads and moonlit ways.|Undercommon|Margins disagree on distances, suggesting deliberate misdirection.
-Ancient|Chronicle of the First Lantern|Celestial|A liturgical history describing a light that predated kingdoms.|Deep Speech|Commentators split on whether the Lantern was a relic, star, or entity.
+Ancient|Chronicle of the First Lantern|Celestial|A liturgical history describing a light that predated kingdoms.|Deep Speech|Commentators split on whether the 'Lantern' was a relic, star, or entity.
 Ancient|Salt Tablets of Nerath|Primordial|Eroded tablets on empire law and ritual taxation.|Abyssal|A hostile gloss reframes civic rites as conquest propaganda.
 '''.strip()
 
