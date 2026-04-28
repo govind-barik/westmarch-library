@@ -1,28 +1,30 @@
 # westmarch-library
 
-Avrae alias pack for a single `!library` command that lets a character search for a random book, with rarity determined by luck and comprehension gated by Intelligence checks.
+Avrae alias pack for a single `!library` command that picks a random book based on a luck roll, then resolves understanding with Intelligence checks.
 
-## Rules implemented
+## Core behavior
 
-- **Luck roll (`1d20`) picks shelf rarity:**
+- `!library` always rolls **1d20 luck**, then picks a random book from that rarity shelf.
+- Shelf by luck roll:
   - 1–9: Common
   - 10–14: Uncommon
   - 15–19: Rare
   - 20: Ancient
-- **Understanding DC by rarity:**
+- Understanding DC by rarity:
   - Common: 10
   - Uncommon: 14
   - Rare: 18
   - Ancient: 19
-- **Understanding roll:**
-  - Advantage if the character knows the book language
-  - Disadvantage if they do not
-  - Normal roll if text is in Common **or** `--comprehend` is used
-- **Rare/Ancient commentary:**
-  - Additional commentary check in a secondary language
+
+## Language and understanding rules
+
+- Advantage if the character knows the book language.
+- Disadvantage if they do not.
+- Normal roll if text is in Common or when `--comprehend` (or `-c`) is used.
+- Rare/Ancient books can include commentary in another language:
   - Rare commentary DC = base DC + 1
   - Ancient commentary DC = base DC + 2
-  - Failure can yield contradictory/misleading interpretation
+  - Failure can produce unreliable interpretation.
 
 ## Usage
 
